@@ -1,6 +1,4 @@
-/**
- * 中文、英文、数字不能超过固定字节
- */
+
 public class TextLengthFilter implements InputFilter {
     int MAX_EN;// 最大英文/数字长度 一个汉字算两个字母
     String regEx = "[\\u4e00-\\u9fa5]"; // unicode编码，判断是否为汉字
